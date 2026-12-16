@@ -1,5 +1,5 @@
 [versions]
-kotlinter = "5.7.0"
+kotlinter = "5.7.1"
 dokka = "2.2.0"
 wpilib = "2026.2.2"
 pathplanner = "2025.2.7"
